@@ -1,6 +1,8 @@
 /* eslint-disable @next/next/no-img-element */
 import ListaImoveis from './lista-imoveis';
 
+export const dynamic = 'force-dynamic';
+
 export type IRecords = {
   docName: string | null
   hdnImovel: string | null
